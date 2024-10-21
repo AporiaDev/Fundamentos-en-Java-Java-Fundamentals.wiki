@@ -73,7 +73,52 @@ Los operadores aritméticos en Java son muy similares a los de la mayoría de le
 *  Multiplicación *
 *  División / 
 *  Residuo o modulo %
- 
 
+## Lectura de valores desde el terminal
 
+En Java se pueden importar varias librerías cuya funcionalidad es permitir la entrada de valores, en esta lectura se enseña el ingreso de valores desde la terminal con **Scanner** la cual se importa con **"import java.util.Scanner"**, se hace de la siguiente manera:
+
+```Java
+\\Importante importar
+import java.util.Scanner;
+
+public class Concatenacion{
+   public static void main(String args []){
+\\crear el objeto
+      Scanner scanner = new Scanner(System.in);
+      System.out.print("Ingrese su numero: ");
+         int num = scanner.nextInt();
+   }
+}
+```
+1. **next()** - Lee el siguiente token de entrada como una cadena (String).
+   - Ejemplo: `String texto = scanner.next();`
+
+2. **nextLine()** - Lee una línea completa de texto como una cadena (String).
+   - Ejemplo: `String linea = scanner.nextLine();`
+
+3. **nextInt()** - Lee el siguiente token de entrada como un entero (int).
+   - Ejemplo: `int numeroEntero = scanner.nextInt();`
+
+4. **nextDouble()** - Lee el siguiente token de entrada como un número decimal (double).
+   - Ejemplo: `double numeroDecimal = scanner.nextDouble();`
+
+5. **nextFloat()** - Lee el siguiente token de entrada como un número decimal (float).
+   - Ejemplo: `float numeroFlotante = scanner.nextFloat();`
+
+6. **nextLong()** - Lee el siguiente token de entrada como un número entero largo (long).
+   - Ejemplo: `long numeroLargo = scanner.nextLong();`
+
+7. **nextShort()** - Lee el siguiente token de entrada como un número entero corto (short).
+   - Ejemplo: `short numeroCorto = scanner.nextShort();`
+
+8. **nextBoolean()** - Lee el siguiente token de entrada como un valor booleano (true o false).
+   - Ejemplo: `boolean valorBooleano = scanner.nextBoolean();`
+
+## Comentarios de sesión finales
+**Tipo de comentario en Java :**
+ * 1)/* Colección
+ * 2)// Una linea
+
+Con esto que se ha enseñado se lleva a cabo una gran parte de fundamentos en java, en la próxima sesión hablaremos de las estructuras repetitivas y secuenciales en Java. Es muy importante tener claro el concepto de secuencia y de buble para poder comprender de una forma más rápida la sesión que ya viene.
 
