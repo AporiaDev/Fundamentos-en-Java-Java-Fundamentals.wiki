@@ -1,4 +1,4 @@
-#Arreglos o ventores
+# Arreglos o ventores
 
 Los arreglos o vectores sirven para guardar datos de forma temporal, los datos guardados en un vector tienen que ser de el mismo tipo. El primer valor o dato toma el índice 0, los índices no inician en 1 si no en 0.
 
