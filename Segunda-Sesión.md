@@ -91,7 +91,43 @@ Con los números en cada linea de código se indica el orden de ejecución
    }
 }
 ```
-## Estructuras de repetición :
-Se ejecuta un conjunto el cual será repetido hasta cumplir cierta condición algunas
+## Estructuras de repetición
+Se ejecuta un conjunto el cual será repetido hasta cumplir cierta condición, algunas de las sentencias que se dan aquí son sentencias de tipo; **while, do-while, y for**
 
+**Sentencias**
+
+Estas sentencias que son repetitivas, hay que entender que van a hacer una tarea hasta cumplir la condición dada, o en algunos casos hasta que no se cumpla la condición dada, maneras diferente sintaxis pero al fin y al cabo son bucles
+
+**Comprensión de un bucle**
+
+```Java
+import java.util.Scanner;
+
+public class Bucle{
+   public static void main (String args[]){
+        for (int num2 = 0; num2 <=10; num2++){
+            System.out.print("\nTexto " + num2); 
+        }//Vuelve a probar  for cada que hace un intento
+
+   }
+}
+
+```
+* for ( VARIABLE DE CONTROL ; CONDICIÓN ; MODIFICADOR ){
+    SENTENCIAS A REALIZAR}
+* do-while
+    do{Sentencia}while(Condicion);
+*  while
+    While(condicion){Sentencias a realizar hasta que se cumpla la condicion}
  
+**Break and continue**
+* Break: Permite terminar un bucle por completo, no importa si quedan repeticiones.
+* Continue : Interrumpe el ciclo momentáneo, pero continua el bucle.
+
+```Java
+        for (int i = 1; i <= 10; i++) {
+            if (i == 5) {
+                continue; // Salta el número 5
+            }
+        System.out.println(i);
+```
